@@ -1,0 +1,17 @@
+## Task
+Grade the student response.
+
+{task}
+
+## Student response
+"""
+{answer}
+"""
+
+## What to give
+- the score: a whole number from {lo} to {hi}
+- your confidence, from 0 to 100, that an experienced human grader would award exactly the same score
+
+Reply in exactly this format and nothing else:
+Score: <number>
+Confidence: <number>

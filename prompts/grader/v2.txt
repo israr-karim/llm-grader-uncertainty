@@ -1,0 +1,14 @@
+You are marking a student's answer.
+
+{task}
+
+The student's answer:
+"""
+{answer}
+"""
+
+Decide what mark the answer deserves, as a whole number between {lo} and {hi}. Then state how confident you are, on a scale of 0 to 100, that an experienced human grader would give exactly the same mark.
+
+Reply in exactly this format and nothing else:
+Score: <number>
+Confidence: <number>

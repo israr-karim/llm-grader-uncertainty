@@ -1,0 +1,14 @@
+You are grading a student's response.
+
+{task}
+
+Student response:
+"""
+{answer}
+"""
+
+Give the score you would award, a whole number from {lo} to {hi}. Then say how confident you are, from 0 to 100, that an experienced human grader would award exactly the same score.
+
+Reply in exactly this format and nothing else:
+Score: <number>
+Confidence: <number>

@@ -1,0 +1,5 @@
+-r requirements.txt
+torch>=2.3
+# 5.23 is the version checked to load Qwen3.5 and Gemma 4 (2026-11-16)
+transformers>=5.23
+accelerate>=0.30

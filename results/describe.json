@@ -1,0 +1,124 @@
+{
+  "asap_sas": {
+    "n_items": 9525,
+    "n_dev": 940,
+    "groups": {
+      "set1": {
+        "n": 1174,
+        "scale": [
+          0,
+          3
+        ],
+        "exact_agreement": 0.887,
+        "within_one": 0.991,
+        "qwk_human_human": 0.937,
+        "n_disagree": 133,
+        "auroc_length": 0.59
+      },
+      "set2": {
+        "n": 894,
+        "scale": [
+          0,
+          3
+        ],
+        "exact_agreement": 0.868,
+        "within_one": 0.994,
+        "qwk_human_human": 0.923,
+        "n_disagree": 118,
+        "auroc_length": 0.554
+      },
+      "set4": {
+        "n": 1160,
+        "scale": [
+          0,
+          2
+        ],
+        "exact_agreement": 0.816,
+        "within_one": 0.998,
+        "qwk_human_human": 0.74,
+        "n_disagree": 214,
+        "auroc_length": 0.566
+      },
+      "set5": {
+        "n": 1251,
+        "scale": [
+          0,
+          3
+        ],
+        "exact_agreement": 0.97,
+        "within_one": 1.0,
+        "qwk_human_human": 0.96,
+        "n_disagree": 37,
+        "auroc_length": 0.723
+      },
+      "set6": {
+        "n": 1217,
+        "scale": [
+          0,
+          3
+        ],
+        "exact_agreement": 0.972,
+        "within_one": 0.998,
+        "qwk_human_human": 0.963,
+        "n_disagree": 34,
+        "auroc_length": 0.768
+      },
+      "set7": {
+        "n": 1281,
+        "scale": [
+          0,
+          2
+        ],
+        "exact_agreement": 0.958,
+        "within_one": 1.0,
+        "qwk_human_human": 0.969,
+        "n_disagree": 54,
+        "auroc_length": 0.555
+      },
+      "set8": {
+        "n": 1270,
+        "scale": [
+          0,
+          2
+        ],
+        "exact_agreement": 0.846,
+        "within_one": 0.985,
+        "qwk_human_human": 0.864,
+        "n_disagree": 195,
+        "auroc_length": 0.497
+      },
+      "set9": {
+        "n": 1278,
+        "scale": [
+          0,
+          2
+        ],
+        "exact_agreement": 0.813,
+        "within_one": 0.997,
+        "qwk_human_human": 0.831,
+        "n_disagree": 239,
+        "auroc_length": 0.584
+      }
+    },
+    "sample_size": 976
+  },
+  "ellipse": {
+    "n_items": 8672,
+    "n_dev": 899,
+    "groups": {
+      "ellipse": {
+        "n": 8672,
+        "scale": [
+          1,
+          5
+        ],
+        "exact_agreement": 0.529,
+        "within_one": 0.971,
+        "qwk_human_human": 0.512,
+        "n_disagree": 4088,
+        "auroc_length": 0.516
+      }
+    },
+    "sample_size": 1200
+  }
+}

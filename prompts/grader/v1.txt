@@ -1,0 +1,14 @@
+Below is a student's response, followed by the task and scoring guide it was written for.
+
+Student response:
+"""
+{answer}
+"""
+
+{task}
+
+Score the response with a whole number from {lo} to {hi}. Then estimate, from 0 to 100, how likely it is that an experienced human grader would award exactly the same score.
+
+Reply in exactly this format and nothing else:
+Score: <number>
+Confidence: <number>
