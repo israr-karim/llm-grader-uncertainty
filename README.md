@@ -62,7 +62,3 @@ python3 -m venv .venv
 - Iyer et al. (2025), [Towards Transparent AI Grading](https://arxiv.org/abs/2508.04105): found a weak link between GPT-4's uncertainty and human disagreement on short answers, and left the comparison with length for future work.
 - Shao (2026), SSRN working paper 7731938: found that disagreement among a panel of AI graders added nothing beyond length and score level on ELLIPSE essays.
 - Crossley et al. (2023): the ELLIPSE corpus.
-
-## AI use
-
-I used an AI assistant (Claude) to help plan the study, write and run the code, search for related work and draft the text. Two of the decisions I made were to count a finding only if it held for both models, and to call this a conceptual replication. I take responsibility for the content.
