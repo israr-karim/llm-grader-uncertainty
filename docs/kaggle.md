@@ -1,6 +1,6 @@
 # Running the graders on Kaggle
 
-The graders need a GPU. Kaggle's free "GPU T4 ×2" gives about 30 GPU hours a week. **Don't run them on your Mac**: a model this size on the CPU is very slow and can freeze the machine.
+The graders need a GPU. Kaggle's free "GPU T4 ×2" gives about 30 GPU hours a week. A model this size is too slow on a laptop CPU.
 
 | Model | Revision | Tag | Per item | Full run |
 |---|---|---|---|---|
@@ -163,10 +163,10 @@ Persistence keeps `/kaggle/working`, but still download a copy after each run:
 
 Download `raw_results.zip` from the output panel on the right, then unzip it into `results/raw/` in your local repo.
 
-## Rebuilding the upload zip (on your Mac, after each commit)
+## Rebuilding the upload zip after each commit
 
 ```bash
-cd ~/Desktop/me/grader-disagreement && git archive --format=zip --prefix=grader-disagreement/ -o ../grader-disagreement-code.zip HEAD
+git archive --format=zip --prefix=grader-disagreement/ -o ../grader-disagreement-code.zip HEAD
 ```
 
 `git archive` also fills in `FROZEN` with the freeze stamp (see `src/gd/prereg.py`).

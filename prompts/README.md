@@ -2,13 +2,13 @@
 
 ## Grader prompts (`grader/`)
 
-`base.txt` is the main prompt. Before freezing the plan, **you** write three paraphrases: `v1.txt`, `v2.txt`, `v3.txt`. Their spread measures how much the grade depends on wording (signal S4).
+`base.txt` is the main prompt. `v1.txt`, `v2.txt` and `v3.txt` are three paraphrases, written before the plan was frozen. Their spread measures how much the grade depends on wording (signal S4).
 
-Rules for paraphrases:
+Rules the paraphrases follow:
 - They must ask for the same thing: one whole-number score in the stated range, then a 0–100 confidence, in the same two-line reply format (`Score:` / `Confidence:`). The parser depends on that format.
 - Keep the placeholders `{task}`, `{answer}`, `{lo}` and `{hi}`. The scripts refuse any file that is missing one.
-- Change the wording and sentence order, not the meaning. Don't add new instructions such as "be strict" or "think step by step".
-- Write them before you see any model output. Don't edit them after freezing.
+- The wording and sentence order change, not the meaning. No new instructions such as "be strict" or "think step by step".
+- They were written before any evaluation output and not edited after freezing.
 
 ### What each paraphrase changes
 

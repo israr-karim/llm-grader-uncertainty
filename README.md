@@ -33,7 +33,7 @@ No signal was significantly better than the baseline in any of the four columns 
 
 ## Limits
 
-- The graders agree with humans less than humans agree with each other, and they did not see the official scoring rubrics for the short answers. Stronger graders may behave differently.
+- The graders agree with humans less than humans agree with each other. On the essay sample, quadratic weighted kappa is 0.51 between the two people, 0.38 for Gemma and about 0.22 for Qwen. They also did not see the official scoring rubrics for the short answers. Stronger graders may behave differently.
 - Most of the short-answer signal comes from two question sets (128 of 976 answers). Length works there too. See [the per-question results](results/exploratory.md).
 - Each item has two human scores, so noise between raters can't be separated from truly ambiguous answers.
 
@@ -65,4 +65,4 @@ python3 -m venv .venv
 
 ## AI use
 
-I used an AI assistant (Claude) to help plan the study, write and run the code, search for related work and draft the text. I made the study's decisions and take responsibility for the content.
+I used an AI assistant (Claude) to help plan the study, write and run the code, search for related work and draft the text. Two of the decisions I made were to count a finding only if it held for both models, and to call this a conceptual replication. I take responsibility for the content.
